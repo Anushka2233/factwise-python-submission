@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+db/*.json
+db/*.tmp
+out/*
+!out/.gitkeep
+!db/.gitkeep
